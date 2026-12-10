@@ -25,6 +25,14 @@ library นี้ทำขึ้นสำหรับรายวิชา **210
 (บน Linux จึงต้องตั้ง `phase1-auth-flags 32` และ `SECLEVEL=0`)
 แต่ ESP32 Arduino core 3.x และ 4.x ใช้ mbedTLS ทำ tunnel นี้ ซึ่ง mbedTLS 3 รองรับแค่ TLS 1.2 ขึ้นไป
 
+## บทความ
+
+เบื้องหลังการทำ library นี้ พร้อมผลทดสอบ บน Medium:
+
+- ภาษาไทย: [ESP32 กับ ChulaWiFi ทำไมถึงเชื่อมต่อ WiFi ไม่ได้ แล้วเราแก้ไขได้อย่างไร?](https://nachod.medium.com/esp32-%E0%B8%81%E0%B8%B1%E0%B8%9A-chulawifi-%E0%B8%97%E0%B8%B3%E0%B9%84%E0%B8%A1%E0%B8%96%E0%B8%B6%E0%B8%87%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B9%88%E0%B8%AD-wifi-%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B9%84%E0%B8%94%E0%B9%89-%E0%B9%81%E0%B8%A5%E0%B9%89%E0%B8%A7%E0%B9%80%E0%B8%A3%E0%B8%B2%E0%B9%81%E0%B8%81%E0%B9%89%E0%B9%84%E0%B8%82%E0%B9%84%E0%B8%94%E0%B9%89%E0%B8%AD%E0%B8%A2%E0%B9%88%E0%B8%B2%E0%B8%87%E0%B9%84%E0%B8%A3-f16dfbbe24d3)
+- ภาษาอังกฤษ: [ESP32 and ChulaWiFi: Why won't it connect to Wi-Fi, and how can we fix it?](https://nachod.medium.com/esp32-and-chulawifi-why-wont-it-connect-to-wi-fi-and-how-can-we-fix-it-d450ad9f8599)
+- บทความที่เกี่ยวข้อง: [เชื่อมต่อ ChulaWiFi และ eduroam บน Linux ง่าย ๆ ด้วยสคริปต์เดียว](https://nachod.medium.com/%E0%B9%80%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%E0%B8%A1%E0%B8%95%E0%B9%88%E0%B8%AD-chulawifi-%E0%B9%81%E0%B8%A5%E0%B8%B0-eduroam-%E0%B8%9A%E0%B8%99-linux-%E0%B8%87%E0%B9%88%E0%B8%B2%E0%B8%A2-%E0%B9%86-%E0%B8%94%E0%B9%89%E0%B8%A7%E0%B8%A2%E0%B8%AA%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%9B%E0%B8%95%E0%B9%8C%E0%B9%80%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B8%A7-998eef253107)
+
 ## เริ่มใช้งาน
 
 1. Arduino IDE → **Boards Manager** → ติดตั้ง **esp32 by Espressif Systems** เวอร์ชัน 4.0.x หรือ 3.3.x
