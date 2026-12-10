@@ -14,7 +14,7 @@ Department of Electrical Engineering, Faculty of Engineering, Chulalongkorn Univ
 
 ## ที่มา
 
-library นี้ทำขึ้นสำหรับรายวิชา **2102541 IoT Fundamentals** **2102447 Electronics Engineering Laboratory** **2102544 Advanced Embedded Systems** และ **2102643 Mechatronics for Electrical Engineering** ซึ่งนิสิตทุกคนต้องให้ ESP32 ต่อ Wi-Fi ของมหาวิทยาลัยได้
+library นี้ทำขึ้นสำหรับรายวิชา **2102541 IoT Fundamentals,** **2102447 Electronics Engineering Laboratory,** **2102544 Advanced Embedded Systems** และ **2102643 Mechatronics for Electrical Engineering** ซึ่งนิสิตทุกคนต้องให้ ESP32 ต่อ Wi-Fi ของมหาวิทยาลัยได้
 
 โน้ตบุ๊กต่อได้ปกติ แต่ ESP32 ที่ใช้ Arduino core รุ่นปัจจุบัน login ไม่ผ่านเลย
 หลุดด้วย reason 2 (`AUTH_EXPIRE`) หรือ 204 (`HANDSHAKE_TIMEOUT`) วนไปเรื่อย ๆ
