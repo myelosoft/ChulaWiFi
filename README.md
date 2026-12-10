@@ -14,8 +14,7 @@ Department of Electrical Engineering, Faculty of Engineering, Chulalongkorn Univ
 
 ## Why this library exists
 
-The library was made for the courses **2102541 IoT Fundamentals** and
-**2102544 Advanced Embedded Systems**, where every student needs an ESP32 on the campus Wi-Fi.
+The library was made for the courses **2102541 IoT Fundamentals,** **2102447 Electronics Engineering Laboratory,** **2102544 Advanced Embedded Systems** and **2102643 Mechatronics for Electrical Engineering**, where every student needs an ESP32 on the campus Wi-Fi.
 
 A laptop connects fine, but an ESP32 with the current Arduino core never gets through the login:
 it keeps disconnecting with reason 2 (`AUTH_EXPIRE`) or 204 (`HANDSHAKE_TIMEOUT`).
