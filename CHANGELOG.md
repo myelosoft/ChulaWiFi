@@ -3,7 +3,8 @@
 ## 2.0.2 (2026-12-10)
 - Credits: "Engineered by Dr. Natthakorn Kasamsumran (NKR)", ESID Research Laboratory,
   Department of Electrical Engineering, Faculty of Engineering, Chulalongkorn University.
-- Course note: 2102541 IoT Fundamentals and 2102544 Advanced Embedded Systems.
+- Course note: 2102541 IoT Fundamentals, 2102447 Electronics Engineering Laboratory,
+  2102544 Advanced Embedded Systems and 2102643 Mechatronics for Electrical Engineering.
 - Hardware test results in the code and README:
   esp32 core 4.0.0 (ESP-IDF v6.1.1) and 3.3.12 (ESP-IDF v5.5.5), examples Basic, Eduroam and HttpGet, all OK.
 - README in English and Thai; first GitHub release.

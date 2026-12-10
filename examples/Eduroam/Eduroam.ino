@@ -5,7 +5,8 @@
  *
  * Engineered by Dr. Natthakorn Kasamsumran (NKR), ESID Research Laboratory,
  * Department of Electrical Engineering, Faculty of Engineering, Chulalongkorn University
- * For 2102541 IoT Fundamentals and 2102544 Advanced Embedded Systems
+ * For 2102541 IoT Fundamentals, 2102447 Electronics Engineering Laboratory,
+ * 2102544 Advanced Embedded Systems and 2102643 Mechatronics for Electrical Engineering
  */
 #include <ChulaWiFi.h>
 

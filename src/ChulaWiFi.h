@@ -5,7 +5,8 @@
  * Embedded Systems and IC Design (ESID) Research Laboratory,
  * Department of Electrical Engineering, Faculty of Engineering, Chulalongkorn University
  *
- * Made for the courses 2102541 IoT Fundamentals and 2102544 Advanced Embedded Systems,
+ * Made for the courses 2102541 IoT Fundamentals, 2102447 Electronics Engineering Laboratory,
+ * 2102544 Advanced Embedded Systems and 2102643 Mechatronics for Electrical Engineering,
  * so that students can put their ESP32 boards on the campus Wi-Fi.
  *
  * Same settings as cu_wifi.sh (NetworkManager):
